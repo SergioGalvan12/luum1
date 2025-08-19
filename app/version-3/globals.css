@@ -1,0 +1,218 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Updated to official Lüm wellness studio color palette */
+  --background: #f1ece7; /* Official light beige */
+  --foreground: #191717; /* Official dark gray/black */
+  --card: #e8d5d0; /* Official beige rosado */
+  --card-foreground: #350a06; /* Official dark brown */
+  --popover: #f1ece7;
+  --popover-foreground: #191717;
+  --primary: #350a06; /* Official dark brown - main brand color */
+  --primary-foreground: #f1ece7;
+  --secondary: #c8a878; /* Official golden beige */
+  --secondary-foreground: #191717;
+  --muted: #cab39c; /* Official beige grisáceo */
+  --muted-foreground: #191717;
+  --accent: #c8a878; /* Official golden beige for highlights */
+  --accent-foreground: #350a06;
+  --destructive: #350a06;
+  --destructive-foreground: #f1ece7;
+  --border: #cab39c;
+  --input: #e8d5d0;
+  --ring: #c8a878;
+  --chart-1: #350a06;
+  --chart-2: #c8a878;
+  --chart-3: #e8d5d0;
+  --chart-4: #cab39c;
+  --chart-5: #191717;
+  --radius: 0.5rem;
+  --sidebar: #e8d5d0;
+  --sidebar-foreground: #191717;
+  --sidebar-primary: #350a06;
+  --sidebar-primary-foreground: #f1ece7;
+  --sidebar-accent: #c8a878;
+  --sidebar-accent-foreground: #191717;
+  --sidebar-border: #cab39c;
+  --sidebar-ring: #c8a878;
+}
+
+.dark {
+  --background: #191717;
+  --foreground: #f1ece7;
+  --card: #350a06;
+  --card-foreground: #f1ece7;
+  --popover: #191717;
+  --popover-foreground: #f1ece7;
+  --primary: #c8a878;
+  --primary-foreground: #191717;
+  --secondary: #350a06;
+  --secondary-foreground: #f1ece7;
+  --muted: #350a06;
+  --muted-foreground: #cab39c;
+  --accent: #c8a878;
+  --accent-foreground: #191717;
+  --destructive: #c8a878;
+  --destructive-foreground: #191717;
+  --border: #350a06;
+  --input: #350a06;
+  --ring: #c8a878;
+  --chart-1: #c8a878;
+  --chart-2: #e8d5d0;
+  --chart-3: #cab39c;
+  --chart-4: #350a06;
+  --chart-5: #f1ece7;
+  --sidebar: #350a06;
+  --sidebar-foreground: #f1ece7;
+  --sidebar-primary: #c8a878;
+  --sidebar-primary-foreground: #191717;
+  --sidebar-accent: #350a06;
+  --sidebar-accent-foreground: #f1ece7;
+  --sidebar-border: #350a06;
+  --sidebar-ring: #c8a878;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Updated to use system fonts Copperplate and Futura as requested */
+  --font-sans: "Futura", "Futura PT", "Avenir Next", ui-sans-serif, system-ui,
+    sans-serif;
+  --font-display: "Copperplate", "Copperplate Gothic", "Trajan Pro", ui-serif,
+    serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  /* Updated font classes for Copperplate variations and added custom styles */
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+  }
+
+  .font-copperplate {
+    font-family: var(--font-display);
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .font-copperplate-wide {
+    font-family: var(--font-display);
+    font-weight: normal;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+  }
+
+  .font-serif {
+    font-family: "Times New Roman", "Georgia", serif;
+    font-weight: 300;
+  }
+
+  /* Added gradient text effect for special headings */
+  .text-gradient {
+    background: linear-gradient(
+      135deg,
+      var(--primary) 0%,
+      var(--secondary) 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Added custom animations for floating elements */
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes slide-in-left {
+    0% {
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes fade-in-up {
+    0% {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-slide-in-left {
+    animation: slide-in-left 1s ease-out;
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 1s ease-out;
+  }
+
+  /* Added custom shadow for enhanced depth */
+  .shadow-3xl {
+    box-shadow: 0 35px 60px -12px rgba(0, 0, 0, 0.25);
+  }
+}
