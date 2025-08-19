@@ -441,7 +441,7 @@ export default function HomePage() {
                 </div>
                 <div className="space-y-6">
                   <p className="text-lg text-muted-foreground leading-relaxed font-light italic">
-                    "{testimonio.text}"
+                    {testimonio.text}
                   </p>
                   <div>
                     <p className="font-display text-xl font-medium text-foreground">

@@ -1,5 +1,5 @@
-import { Button } from "@/components/ui/button"
-import Image from "next/image"
+import { Button } from "@/components/ui/button";
+import Image from "next/image";
 
 export default function HomePage() {
   return (
@@ -8,19 +8,27 @@ export default function HomePage() {
       <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-2xl border-b border-primary/5">
         <div className="container mx-auto px-8">
           <div className="flex items-center justify-between py-8">
-            <Image src="/lum-logo.png" alt="Lüm Wellness Studio" width={120} height={60} className="h-12 w-auto" />
+            <Image
+              src="/lum-logo.png"
+              alt="Lüm Wellness Studio"
+              width={120}
+              height={60}
+              className="h-12 w-auto"
+            />
 
             <nav className="hidden lg:flex items-center space-x-20">
-              {["FILOSOFÍA", "MÉTODO", "EXPERIENCIAS", "CONTACTO"].map((item) => (
-                <a
-                  key={item}
-                  href={`#${item.toLowerCase()}`}
-                  className="font-copperplate text-[9px] text-foreground/50 hover:text-primary transition-all duration-700 tracking-[0.4em] relative group"
-                >
-                  {item}
-                  <span className="absolute -bottom-2 left-0 w-0 h-[1px] bg-primary group-hover:w-full transition-all duration-700"></span>
-                </a>
-              ))}
+              {["FILOSOFÍA", "MÉTODO", "EXPERIENCIAS", "CONTACTO"].map(
+                (item) => (
+                  <a
+                    key={item}
+                    href={`#${item.toLowerCase()}`}
+                    className="font-copperplate text-[9px] text-foreground/50 hover:text-primary transition-all duration-700 tracking-[0.4em] relative group"
+                  >
+                    {item}
+                    <span className="absolute -bottom-2 left-0 w-0 h-[1px] bg-primary group-hover:w-full transition-all duration-700"></span>
+                  </a>
+                )
+              )}
             </nav>
 
             <Button className="bg-primary text-primary-foreground hover:bg-primary/90 font-copperplate text-[9px] tracking-[0.3em] px-12 py-4 rounded-none border-0">
@@ -46,9 +54,13 @@ export default function HomePage() {
               {/* Badge Exclusivo */}
               <div className="inline-flex items-center space-x-6 bg-primary/3 backdrop-blur-xl rounded-full px-10 py-5 border border-primary/8">
                 <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
-                <span className="font-copperplate text-[8px] text-primary tracking-[0.5em]">WELLNESS REDEFINED</span>
+                <span className="font-copperplate text-[8px] text-primary tracking-[0.5em]">
+                  WELLNESS REDEFINED
+                </span>
                 <div className="w-8 h-[1px] bg-primary/30"></div>
-                <span className="font-copperplate text-[8px] text-foreground/60 tracking-[0.3em]">EST. 2024</span>
+                <span className="font-copperplate text-[8px] text-foreground/60 tracking-[0.3em]">
+                  EST. 2024
+                </span>
               </div>
 
               {/* Título Principal - Diseño Arquitectónico */}
@@ -57,7 +69,9 @@ export default function HomePage() {
                   {/* Línea superior decorativa */}
                   <div className="flex items-center space-x-8 mb-16">
                     <div className="w-32 h-[1px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
-                    <span className="font-copperplate text-[8px] text-foreground/40 tracking-[0.6em]">STUDIO</span>
+                    <span className="font-copperplate text-[8px] text-foreground/40 tracking-[0.6em]">
+                      STUDIO
+                    </span>
                   </div>
 
                   <h1 className="font-copperplate text-8xl lg:text-[12rem] xl:text-[14rem] font-light text-foreground leading-[0.75] tracking-[-0.02em]">
@@ -90,7 +104,9 @@ export default function HomePage() {
                   <div className="md:col-span-7 space-y-8">
                     <p className="font-serif text-3xl lg:text-4xl text-foreground font-light leading-[1.3] tracking-wide">
                       Donde la precisión
-                      <span className="block text-primary font-normal mt-2">encuentra la gracia</span>
+                      <span className="block text-primary font-normal mt-2">
+                        encuentra la gracia
+                      </span>
                     </p>
                   </div>
                   <div className="md:col-span-5">
@@ -105,20 +121,26 @@ export default function HomePage() {
                   <div className="space-y-6">
                     <div className="flex items-center space-x-4 mb-6">
                       <div className="w-8 h-[1px] bg-primary"></div>
-                      <span className="font-copperplate text-[8px] text-primary tracking-[0.4em]">01</span>
+                      <span className="font-copperplate text-[8px] text-primary tracking-[0.4em]">
+                        01
+                      </span>
                     </div>
                     <p className="font-serif text-xl text-muted-foreground leading-relaxed">
-                      Metodología respaldada por décadas de investigación en biomecánica y neurociencia del movimiento.
+                      Metodología respaldada por décadas de investigación en
+                      biomecánica y neurociencia del movimiento.
                     </p>
                   </div>
 
                   <div className="space-y-6 md:mt-16">
                     <div className="flex items-center space-x-4 mb-6">
                       <div className="w-8 h-[1px] bg-secondary"></div>
-                      <span className="font-copperplate text-[8px] text-secondary tracking-[0.4em]">02</span>
+                      <span className="font-copperplate text-[8px] text-secondary tracking-[0.4em]">
+                        02
+                      </span>
                     </div>
                     <p className="font-serif text-xl text-muted-foreground leading-relaxed">
-                      Instructores certificados internacionalmente con formación continua en las técnicas más avanzadas.
+                      Instructores certificados internacionalmente con formación
+                      continua en las técnicas más avanzadas.
                     </p>
                   </div>
                 </div>
@@ -162,8 +184,12 @@ export default function HomePage() {
 
                     {/* Overlay informativo */}
                     <div className="absolute bottom-8 left-8 right-8 bg-background/90 backdrop-blur-xl p-6 z-20">
-                      <p className="font-copperplate text-[8px] text-primary tracking-[0.3em] mb-2">ARQUITECTURA</p>
-                      <p className="font-serif text-sm text-muted-foreground">Diseño biofílico para el bienestar</p>
+                      <p className="font-copperplate text-[8px] text-primary tracking-[0.3em] mb-2">
+                        ARQUITECTURA
+                      </p>
+                      <p className="font-serif text-sm text-muted-foreground">
+                        Diseño biofílico para el bienestar
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -181,7 +207,9 @@ export default function HomePage() {
 
                     {/* Badge de certificación */}
                     <div className="absolute top-6 right-6 bg-primary text-primary-foreground rounded-full w-16 h-16 flex items-center justify-center">
-                      <span className="font-copperplate text-[8px] tracking-wide">CERT</span>
+                      <span className="font-copperplate text-[8px] tracking-wide">
+                        CERT
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -219,7 +247,9 @@ export default function HomePage() {
                   <div className="space-y-4">
                     <div className="flex items-center space-x-3">
                       <div className="w-3 h-3 bg-primary rounded-full"></div>
-                      <span className="font-copperplate text-[8px] text-primary tracking-[0.3em]">DESDE 2024</span>
+                      <span className="font-copperplate text-[8px] text-primary tracking-[0.3em]">
+                        DESDE 2024
+                      </span>
                     </div>
                     <p className="font-serif text-sm text-muted-foreground leading-relaxed">
                       Redefiniendo los estándares del bienestar integral
@@ -245,7 +275,9 @@ export default function HomePage() {
               </div>
             </div>
             <div className="transform rotate-90 origin-center mt-12">
-              <span className="font-copperplate text-[7px] text-muted-foreground/60 tracking-[0.5em]">EXPLORAR</span>
+              <span className="font-copperplate text-[7px] text-muted-foreground/60 tracking-[0.5em]">
+                EXPLORAR
+              </span>
             </div>
           </div>
         </div>
@@ -263,17 +295,22 @@ export default function HomePage() {
                 </span>
                 <h2 className="font-copperplate text-5xl lg:text-6xl font-normal text-foreground leading-tight">
                   MÁS QUE EJERCICIO,
-                  <span className="block text-gradient mt-4">UNA REVOLUCIÓN</span>
+                  <span className="block text-gradient mt-4">
+                    UNA REVOLUCIÓN
+                  </span>
                 </h2>
               </div>
 
               <div className="space-y-12">
                 <div className="relative pl-12">
                   <div className="absolute left-0 top-0 w-8 h-[1px] bg-primary"></div>
-                  <h3 className="font-copperplate text-lg text-foreground mb-4 tracking-wide">MOVIMIENTO CONSCIENTE</h3>
+                  <h3 className="font-copperplate text-lg text-foreground mb-4 tracking-wide">
+                    MOVIMIENTO CONSCIENTE
+                  </h3>
                   <p className="font-serif text-muted-foreground leading-relaxed text-lg">
-                    Cada gesto tiene intención. Conectamos respiración con movimiento para crear una experiencia que
-                    trasciende lo físico y toca el alma.
+                    Cada gesto tiene intención. Conectamos respiración con
+                    movimiento para crear una experiencia que trasciende lo
+                    físico y toca el alma.
                   </p>
                 </div>
 
@@ -283,17 +320,20 @@ export default function HomePage() {
                     ATENCIÓN PERSONALIZADA
                   </h3>
                   <p className="font-serif text-muted-foreground leading-relaxed text-lg">
-                    Reconocemos la singularidad de cada cuerpo. Nuestros maestros adaptan cada sesión a tu esencia única
-                    y objetivos personales.
+                    Reconocemos la singularidad de cada cuerpo. Nuestros
+                    maestros adaptan cada sesión a tu esencia única y objetivos
+                    personales.
                   </p>
                 </div>
 
                 <div className="relative pl-12">
                   <div className="absolute left-0 top-0 w-8 h-[1px] bg-accent"></div>
-                  <h3 className="font-copperplate text-lg text-foreground mb-4 tracking-wide">BIENESTAR INTEGRAL</h3>
+                  <h3 className="font-copperplate text-lg text-foreground mb-4 tracking-wide">
+                    BIENESTAR INTEGRAL
+                  </h3>
                   <p className="font-serif text-muted-foreground leading-relaxed text-lg">
-                    Creemos en la armonía entre fuerza y flexibilidad, tensión y relajación. Es la sinfonía perfecta del
-                    ser.
+                    Creemos en la armonía entre fuerza y flexibilidad, tensión y
+                    relajación. Es la sinfonía perfecta del ser.
                   </p>
                 </div>
               </div>
@@ -315,7 +355,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="galeria" className="py-40 bg-primary text-primary-foreground relative overflow-hidden">
+      <section
+        id="galeria"
+        className="py-40 bg-primary text-primary-foreground relative overflow-hidden"
+      >
         <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/95 to-primary/90"></div>
         <div className="container mx-auto px-8 relative z-10">
           <div className="text-center mb-24 space-y-8">
@@ -327,8 +370,9 @@ export default function HomePage() {
               <span className="block mt-4">LA TRANSFORMACIÓN</span>
             </h2>
             <p className="font-serif text-xl text-primary-foreground/90 max-w-4xl mx-auto leading-relaxed">
-              Cada rincón de Lüm ha sido diseñado para inspirar tranquilidad y fomentar la conexión interior. Un refugio
-              donde el alma encuentra su hogar.
+              Cada rincón de Lüm ha sido diseñado para inspirar tranquilidad y
+              fomentar la conexión interior. Un refugio donde el alma encuentra
+              su hogar.
             </p>
           </div>
 
@@ -408,8 +452,12 @@ export default function HomePage() {
                 <div className="w-20 h-20 bg-primary-foreground/10 rounded-full flex items-center justify-center mx-auto">
                   <div className="w-3 h-3 bg-primary-foreground rounded-full"></div>
                 </div>
-                <h3 className="font-copperplate text-lg text-primary-foreground tracking-wide">{item.title}</h3>
-                <p className="font-serif text-primary-foreground/80 leading-relaxed text-lg">{item.description}</p>
+                <h3 className="font-copperplate text-lg text-primary-foreground tracking-wide">
+                  {item.title}
+                </h3>
+                <p className="font-serif text-primary-foreground/80 leading-relaxed text-lg">
+                  {item.description}
+                </p>
               </div>
             ))}
           </div>
@@ -461,8 +509,12 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="space-y-6">
-                  <h3 className="font-copperplate text-2xl text-foreground tracking-wide">{experience.title}</h3>
-                  <p className="font-serif text-muted-foreground leading-relaxed text-lg">{experience.description}</p>
+                  <h3 className="font-copperplate text-2xl text-foreground tracking-wide">
+                    {experience.title}
+                  </h3>
+                  <p className="font-serif text-muted-foreground leading-relaxed text-lg">
+                    {experience.description}
+                  </p>
                   <div className="pt-6">
                     <Button
                       variant="ghost"
@@ -481,7 +533,9 @@ export default function HomePage() {
       <section className="py-40 bg-muted/30">
         <div className="container mx-auto px-8">
           <div className="text-center mb-24 space-y-8">
-            <span className="font-copperplate-wide text-[10px] text-primary/80 tracking-[0.3em]">TESTIMONIOS</span>
+            <span className="font-copperplate-wide text-[10px] text-primary/80 tracking-[0.3em]">
+              TESTIMONIOS
+            </span>
             <h2 className="font-copperplate text-5xl lg:text-6xl font-normal text-foreground leading-tight">
               HISTORIAS DE
               <span className="block text-gradient mt-4">TRANSFORMACIÓN</span>
@@ -520,10 +574,16 @@ export default function HomePage() {
                   />
                 </div>
                 <div className="space-y-8">
-                  <p className="font-serif text-xl text-muted-foreground leading-relaxed italic">"{testimonio.text}"</p>
+                  <p className="font-serif text-xl text-muted-foreground leading-relaxed italic">
+                    {testimonio.text}
+                  </p>
                   <div>
-                    <p className="font-copperplate text-xl text-foreground tracking-wide">{testimonio.name}</p>
-                    <p className="font-serif text-sm text-muted-foreground/80 tracking-wide mt-2">{testimonio.role}</p>
+                    <p className="font-copperplate text-xl text-foreground tracking-wide">
+                      {testimonio.name}
+                    </p>
+                    <p className="font-serif text-sm text-muted-foreground/80 tracking-wide mt-2">
+                      {testimonio.role}
+                    </p>
                   </div>
                 </div>
               </div>
@@ -551,8 +611,9 @@ export default function HomePage() {
                 <span className="block mt-6">TE ESPERA</span>
               </h2>
               <p className="font-serif text-2xl text-primary-foreground/90 max-w-3xl mx-auto leading-relaxed">
-                Únete a una comunidad que entiende que el verdadero bienestar trasciende el cuerpo. Es tiempo de
-                descubrir tu versión más auténtica.
+                Únete a una comunidad que entiende que el verdadero bienestar
+                trasciende el cuerpo. Es tiempo de descubrir tu versión más
+                auténtica.
               </p>
             </div>
 
@@ -580,10 +641,17 @@ export default function HomePage() {
         <div className="container mx-auto px-8">
           <div className="grid lg:grid-cols-4 gap-16 mb-20">
             <div className="lg:col-span-2 space-y-10">
-              <Image src="/lum-logo.png" alt="Lüm Wellness Studio" width={180} height={90} className="h-18 w-auto" />
+              <Image
+                src="/lum-logo.png"
+                alt="Lüm Wellness Studio"
+                width={180}
+                height={90}
+                className="h-18 w-auto"
+              />
               <p className="font-serif text-sidebar-foreground/80 leading-relaxed text-xl max-w-lg">
-                Más que un estudio de pilates, somos tu compañero en el viaje hacia el bienestar integral. Cada día es
-                una oportunidad para evolucionar.
+                Más que un estudio de pilates, somos tu compañero en el viaje
+                hacia el bienestar integral. Cada día es una oportunidad para
+                evolucionar.
               </p>
               <div className="flex space-x-8">
                 {["IG", "FB", "WA"].map((social) => (
@@ -591,14 +659,18 @@ export default function HomePage() {
                     key={social}
                     className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center hover:bg-primary/20 transition-colors cursor-pointer"
                   >
-                    <span className="text-primary font-copperplate text-sm tracking-wide">{social}</span>
+                    <span className="text-primary font-copperplate text-sm tracking-wide">
+                      {social}
+                    </span>
                   </div>
                 ))}
               </div>
             </div>
 
             <div className="space-y-8">
-              <h3 className="font-copperplate text-xl text-sidebar-foreground tracking-wide">CONTACTO</h3>
+              <h3 className="font-copperplate text-xl text-sidebar-foreground tracking-wide">
+                CONTACTO
+              </h3>
               <div className="space-y-6 font-serif text-sidebar-foreground/80">
                 <div className="flex items-start space-x-4">
                   <span className="text-primary mt-1 text-lg">📍</span>
@@ -619,7 +691,9 @@ export default function HomePage() {
             </div>
 
             <div className="space-y-8">
-              <h3 className="font-copperplate text-xl text-sidebar-foreground tracking-wide">HORARIOS</h3>
+              <h3 className="font-copperplate text-xl text-sidebar-foreground tracking-wide">
+                HORARIOS
+              </h3>
               <div className="space-y-4 font-serif text-sidebar-foreground/80">
                 {[
                   { day: "Lunes - Viernes", hours: "6:00 - 21:00" },
@@ -653,5 +727,5 @@ export default function HomePage() {
         </div>
       </footer>
     </div>
-  )
+  );
 }
